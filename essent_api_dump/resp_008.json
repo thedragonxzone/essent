@@ -1,0 +1,584 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/consumption-data/v1?period_type=hour&start_date=2025-11-17&end_date=2025-11-17&include_expected=false&include_current=false&account_id=0171656711&supply_address_id=0702120270&contract_group_id=000201373415",
+  "data": {
+    "period_type": "hour",
+    "consumptions": [
+      {
+        "period": {
+          "start_date_time": "2025-11-17T00:00:00",
+          "end_date_time": "2025-11-17T00:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.168,
+              "return_supply_volume": 0,
+              "total_volume": 0.168
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T01:00:00",
+          "end_date_time": "2025-11-17T01:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.176,
+              "return_supply_volume": 0,
+              "total_volume": 0.176
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T02:00:00",
+          "end_date_time": "2025-11-17T02:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.023,
+              "return_supply_volume": 0,
+              "total_volume": 0.023
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.165,
+              "return_supply_volume": 0,
+              "total_volume": 0.165
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T03:00:00",
+          "end_date_time": "2025-11-17T03:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.18,
+              "return_supply_volume": 0,
+              "total_volume": 0.18
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T04:00:00",
+          "end_date_time": "2025-11-17T04:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.023,
+              "return_supply_volume": 0,
+              "total_volume": 0.023
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.196,
+              "return_supply_volume": 0,
+              "total_volume": 0.196
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T05:00:00",
+          "end_date_time": "2025-11-17T05:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.024,
+              "return_supply_volume": 0,
+              "total_volume": 0.024
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.611,
+              "return_supply_volume": 0,
+              "total_volume": 0.611
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T06:00:00",
+          "end_date_time": "2025-11-17T06:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.173,
+              "return_supply_volume": 0,
+              "total_volume": 0.173
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.673,
+              "return_supply_volume": 0,
+              "total_volume": 0.673
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T07:00:00",
+          "end_date_time": "2025-11-17T07:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.196,
+              "return_supply_volume": 0,
+              "total_volume": 0.196
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T08:00:00",
+          "end_date_time": "2025-11-17T08:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.115,
+              "return_supply_volume": -0.016,
+              "total_volume": 0.099
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T09:00:00",
+          "end_date_time": "2025-11-17T09:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.056,
+              "return_supply_volume": 0,
+              "total_volume": 0.056
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": -0.56,
+              "total_volume": -0.56
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T10:00:00",
+          "end_date_time": "2025-11-17T10:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.192,
+              "return_supply_volume": 0,
+              "total_volume": 0.192
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.029,
+              "return_supply_volume": -1.242,
+              "total_volume": -1.213
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T11:00:00",
+          "end_date_time": "2025-11-17T11:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.168,
+              "return_supply_volume": 0,
+              "total_volume": 0.168
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": -2.454,
+              "total_volume": -2.454
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T12:00:00",
+          "end_date_time": "2025-11-17T12:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.036,
+              "return_supply_volume": -1.27,
+              "total_volume": -1.234
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T13:00:00",
+          "end_date_time": "2025-11-17T13:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.081,
+              "return_supply_volume": -0.06,
+              "total_volume": 0.021
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T14:00:00",
+          "end_date_time": "2025-11-17T14:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.035,
+              "return_supply_volume": 0,
+              "total_volume": 0.035
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.467,
+              "return_supply_volume": -0.26,
+              "total_volume": 0.207
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T15:00:00",
+          "end_date_time": "2025-11-17T15:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.103,
+              "return_supply_volume": 0,
+              "total_volume": 0.103
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.186,
+              "return_supply_volume": -0.063,
+              "total_volume": 0.123
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T16:00:00",
+          "end_date_time": "2025-11-17T16:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.02,
+              "return_supply_volume": 0,
+              "total_volume": 0.02
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.333,
+              "return_supply_volume": 0,
+              "total_volume": 0.333
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T17:00:00",
+          "end_date_time": "2025-11-17T17:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.885,
+              "return_supply_volume": 0,
+              "total_volume": 0.885
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T18:00:00",
+          "end_date_time": "2025-11-17T18:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.087,
+              "return_supply_volume": 0,
+              "total_volume": 0.087
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.387,
+              "return_supply_volume": 0,
+              "total_volume": 0.387
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T19:00:00",
+          "end_date_time": "2025-11-17T19:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.123,
+              "return_supply_volume": 0,
+              "total_volume": 0.123
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.372,
+              "return_supply_volume": 0,
+              "total_volume": 0.372
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T20:00:00",
+          "end_date_time": "2025-11-17T20:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0.065,
+              "return_supply_volume": 0,
+              "total_volume": 0.065
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.2,
+              "return_supply_volume": 0,
+              "total_volume": 0.2
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T21:00:00",
+          "end_date_time": "2025-11-17T21:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.239,
+              "return_supply_volume": 0,
+              "total_volume": 0.239
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T22:00:00",
+          "end_date_time": "2025-11-17T22:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.224,
+              "return_supply_volume": 0,
+              "total_volume": 0.224
+            }
+          }
+        ]
+      },
+      {
+        "period": {
+          "start_date_time": "2025-11-17T23:00:00",
+          "end_date_time": "2025-11-17T23:59:59"
+        },
+        "energy_usages": [
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 0,
+              "return_supply_volume": 0,
+              "total_volume": 0
+            }
+          },
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 0.164,
+              "return_supply_volume": 0,
+              "total_volume": 0.164
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

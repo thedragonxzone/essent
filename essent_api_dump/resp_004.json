@@ -1,0 +1,6 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/energy-usage-categories/v1?supplyAddressId=0702120270&energyType=electricity",
+  "data": {
+    "energyUsageCategories": []
+  }
+}

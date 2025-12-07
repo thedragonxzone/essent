@@ -1,0 +1,285 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/consumption-ref-benchmarks/v1?year=2025&reference_code=H1P%2CH2P%2CH3P%2CH4P%2CH5P",
+  "data": [
+    {
+      "reference_code": "H1P",
+      "energy_type": "electricity",
+      "year": 2025,
+      "monthly_volumes": [
+        {
+          "month_number": 1,
+          "volume": 160
+        },
+        {
+          "month_number": 2,
+          "volume": 140
+        },
+        {
+          "month_number": 3,
+          "volume": 147
+        },
+        {
+          "month_number": 4,
+          "volume": 132
+        },
+        {
+          "month_number": 5,
+          "volume": 127
+        },
+        {
+          "month_number": 6,
+          "volume": 122
+        },
+        {
+          "month_number": 7,
+          "volume": 124
+        },
+        {
+          "month_number": 8,
+          "volume": 123
+        },
+        {
+          "month_number": 9,
+          "volume": 122
+        },
+        {
+          "month_number": 10,
+          "volume": 133
+        },
+        {
+          "month_number": 11,
+          "volume": 145
+        },
+        {
+          "month_number": 12,
+          "volume": 165
+        }
+      ],
+      "total_volume": 1640
+    },
+    {
+      "reference_code": "H2P",
+      "energy_type": "electricity",
+      "year": 2025,
+      "monthly_volumes": [
+        {
+          "month_number": 1,
+          "volume": 249
+        },
+        {
+          "month_number": 2,
+          "volume": 218
+        },
+        {
+          "month_number": 3,
+          "volume": 228
+        },
+        {
+          "month_number": 4,
+          "volume": 206
+        },
+        {
+          "month_number": 5,
+          "volume": 198
+        },
+        {
+          "month_number": 6,
+          "volume": 190
+        },
+        {
+          "month_number": 7,
+          "volume": 193
+        },
+        {
+          "month_number": 8,
+          "volume": 191
+        },
+        {
+          "month_number": 9,
+          "volume": 190
+        },
+        {
+          "month_number": 10,
+          "volume": 207
+        },
+        {
+          "month_number": 11,
+          "volume": 226
+        },
+        {
+          "month_number": 12,
+          "volume": 254
+        }
+      ],
+      "total_volume": 2550
+    },
+    {
+      "reference_code": "H3P",
+      "energy_type": "electricity",
+      "year": 2025,
+      "monthly_volumes": [
+        {
+          "month_number": 1,
+          "volume": 300
+        },
+        {
+          "month_number": 2,
+          "volume": 263
+        },
+        {
+          "month_number": 3,
+          "volume": 276
+        },
+        {
+          "month_number": 4,
+          "volume": 249
+        },
+        {
+          "month_number": 5,
+          "volume": 239
+        },
+        {
+          "month_number": 6,
+          "volume": 229
+        },
+        {
+          "month_number": 7,
+          "volume": 233
+        },
+        {
+          "month_number": 8,
+          "volume": 231
+        },
+        {
+          "month_number": 9,
+          "volume": 229
+        },
+        {
+          "month_number": 10,
+          "volume": 251
+        },
+        {
+          "month_number": 11,
+          "volume": 272
+        },
+        {
+          "month_number": 12,
+          "volume": 308
+        }
+      ],
+      "total_volume": 3080
+    },
+    {
+      "reference_code": "H4P",
+      "energy_type": "electricity",
+      "year": 2025,
+      "monthly_volumes": [
+        {
+          "month_number": 1,
+          "volume": 351
+        },
+        {
+          "month_number": 2,
+          "volume": 308
+        },
+        {
+          "month_number": 3,
+          "volume": 322
+        },
+        {
+          "month_number": 4,
+          "volume": 291
+        },
+        {
+          "month_number": 5,
+          "volume": 279
+        },
+        {
+          "month_number": 6,
+          "volume": 268
+        },
+        {
+          "month_number": 7,
+          "volume": 272
+        },
+        {
+          "month_number": 8,
+          "volume": 270
+        },
+        {
+          "month_number": 9,
+          "volume": 268
+        },
+        {
+          "month_number": 10,
+          "volume": 293
+        },
+        {
+          "month_number": 11,
+          "volume": 318
+        },
+        {
+          "month_number": 12,
+          "volume": 360
+        }
+      ],
+      "total_volume": 3600
+    },
+    {
+      "reference_code": "H5P",
+      "energy_type": "electricity",
+      "year": 2025,
+      "monthly_volumes": [
+        {
+          "month_number": 1,
+          "volume": 388
+        },
+        {
+          "month_number": 2,
+          "volume": 340
+        },
+        {
+          "month_number": 3,
+          "volume": 356
+        },
+        {
+          "month_number": 4,
+          "volume": 321
+        },
+        {
+          "month_number": 5,
+          "volume": 308
+        },
+        {
+          "month_number": 6,
+          "volume": 296
+        },
+        {
+          "month_number": 7,
+          "volume": 301
+        },
+        {
+          "month_number": 8,
+          "volume": 298
+        },
+        {
+          "month_number": 9,
+          "volume": 296
+        },
+        {
+          "month_number": 10,
+          "volume": 324
+        },
+        {
+          "month_number": 11,
+          "volume": 352
+        },
+        {
+          "month_number": 12,
+          "volume": 400
+        }
+      ],
+      "total_volume": 3980
+    }
+  ]
+}

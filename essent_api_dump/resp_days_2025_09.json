@@ -1,0 +1,8 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/consumption-data/v1?period_type=day&start_date=2025-10-01&end_date=2025-09-30&include_expected=false&include_current=false&account_id=0171656711&supply_address_id=0702120270&contract_group_id=000201373415",
+  "data": {
+    "statusCode": 400,
+    "message": "StartDate should not be greater than endDate or currentDate",
+    "code": "input_validation"
+  }
+}

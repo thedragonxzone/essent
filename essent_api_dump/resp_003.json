@@ -1,0 +1,69 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/consumption-availability/v1?account_id=0171656711&supply_address_id=0702120270&contract_group_id=000201373415",
+  "data": {
+    "year": {
+      "over_all_period": {
+        "start_date": "2022-11-19",
+        "end_date": "2025-11-01"
+      },
+      "electricity": {
+        "start_date": "2022-11-19",
+        "end_date": "2025-11-01"
+      },
+      "gas": {
+        "start_date": "2022-11-19",
+        "end_date": "2025-11-01"
+      },
+      "cost": {
+        "start_date": "2022-11-19",
+        "end_date": "2025-11-01"
+      }
+    },
+    "month": {
+      "over_all_period": {
+        "start_date": "2022-11-01",
+        "end_date": "2025-11-18"
+      },
+      "electricity": {
+        "start_date": "2022-11-01",
+        "end_date": "2025-11-17"
+      },
+      "gas": {
+        "start_date": "2022-11-01",
+        "end_date": "2025-11-18"
+      },
+      "cost": {
+        "start_date": "2022-11-01",
+        "end_date": "2025-10-31"
+      }
+    },
+    "day": {
+      "over_all_period": {
+        "start_date": "2025-09-18",
+        "end_date": "2025-11-18"
+      },
+      "electricity": {
+        "start_date": "2025-09-18",
+        "end_date": "2025-11-17"
+      },
+      "gas": {
+        "start_date": "2025-09-18",
+        "end_date": "2025-11-18"
+      }
+    },
+    "hour": {
+      "over_all_period": {
+        "start_date": "2025-10-19",
+        "end_date": "2025-11-18"
+      },
+      "electricity": {
+        "start_date": "2025-10-19",
+        "end_date": "2025-11-17"
+      },
+      "gas": {
+        "start_date": "2025-10-19",
+        "end_date": "2025-11-18"
+      }
+    }
+  }
+}

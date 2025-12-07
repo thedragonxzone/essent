@@ -1,0 +1,204 @@
+{
+  "url": "https://mijn.essent.nl/api/energy-insights/consumption-data/v1?period_type=year&start_date=2022-11-19&end_date=2025-11-01&include_expected=true&include_current=true&account_id=0171656711&supply_address_id=0702120270&contract_group_id=000201373415",
+  "data": {
+    "period_type": "year",
+    "consumptions": [
+      {
+        "period": {
+          "start_date_time": "2022-07-26T00:00:00",
+          "end_date_time": "2023-07-25T00:00:00",
+          "is_current": false
+        },
+        "energy_usages": [
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 1151,
+              "consumption_cost": 615,
+              "return_supply_volume": -3946,
+              "return_supply_cost": -1065.42,
+              "total_volume": -2795,
+              "fixed_cost": -288.43,
+              "variable_cost": -162.37,
+              "total_cost": -450.8
+            }
+          },
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 905,
+              "consumption_cost": 1889.92,
+              "return_supply_volume": 0,
+              "total_volume": 905,
+              "fixed_cost": 270.85,
+              "variable_cost": 1619.07,
+              "total_cost": 1889.92
+            }
+          }
+        ],
+        "fixed_actual_cost": -17.58,
+        "variable_actual_cost": 1456.7,
+        "total_actual_cost": 1439.12,
+        "fixed_total_cost": -17.58,
+        "variable_total_cost": 1456.7,
+        "total_cost": 1439.12
+      },
+      {
+        "period": {
+          "start_date_time": "2023-07-26T00:00:00",
+          "end_date_time": "2024-07-25T00:00:00",
+          "is_current": false
+        },
+        "energy_usages": [
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 1083,
+              "consumption_cost": 654,
+              "return_supply_volume": -3441,
+              "return_supply_cost": -929.07,
+              "total_volume": -2358,
+              "fixed_cost": -131.76,
+              "variable_cost": -143.33,
+              "total_cost": -275.09
+            }
+          },
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 597,
+              "consumption_cost": 1235.41,
+              "return_supply_volume": 0,
+              "total_volume": 597,
+              "fixed_cost": 286.77,
+              "variable_cost": 948.64,
+              "total_cost": 1235.41
+            }
+          }
+        ],
+        "fixed_actual_cost": 155.01,
+        "variable_actual_cost": 805.31,
+        "total_actual_cost": 960.32,
+        "fixed_total_cost": 155.01,
+        "variable_total_cost": 805.31,
+        "total_cost": 960.32
+      },
+      {
+        "period": {
+          "start_date_time": "2024-07-26T00:00:00",
+          "end_date_time": "2025-07-25T00:00:00",
+          "is_current": false
+        },
+        "energy_usages": [
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 1880,
+              "consumption_cost": 1197,
+              "return_supply_volume": -3870,
+              "return_supply_cost": -1044.9,
+              "total_volume": -1990,
+              "fixed_cost": 387.69,
+              "variable_cost": -235.13,
+              "total_cost": 152.56
+            }
+          },
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 585,
+              "consumption_cost": 1126.29,
+              "return_supply_volume": 0,
+              "total_volume": 585,
+              "fixed_cost": 324.11,
+              "variable_cost": 802.18,
+              "total_cost": 1126.29
+            }
+          }
+        ],
+        "fixed_actual_cost": 711.8,
+        "variable_actual_cost": 567.05,
+        "total_actual_cost": 1278.85,
+        "fixed_total_cost": 711.8,
+        "variable_total_cost": 567.05,
+        "total_cost": 1278.85
+      },
+      {
+        "period": {
+          "start_date_time": "2025-07-26T00:00:00",
+          "end_date_time": "2026-07-25T00:00:00",
+          "actual_usage_until_date": "2025-11-01T00:00:00",
+          "is_current": true
+        },
+        "energy_usages": [
+          {
+            "energy_type": "electricity",
+            "actualUsage": {
+              "consumption_volume": 413,
+              "return_supply_volume": -1054,
+              "total_volume": -641,
+              "fixed_cost": 118.51,
+              "variable_cost": -96.15,
+              "total_cost": 22.36
+            },
+            "expectedUsage": {
+              "consumption_volume": 1471,
+              "return_supply_volume": -2570,
+              "total_volume": -1099,
+              "fixed_cost": 315.88,
+              "variable_cost": -164.85,
+              "total_cost": 151.03
+            },
+            "totalUsage": {
+              "consumption_volume": 1884,
+              "return_supply_volume": -3624,
+              "total_volume": -1740,
+              "fixed_cost": 434.39,
+              "variable_cost": -261,
+              "total_cost": 173.39
+            }
+          },
+          {
+            "energy_type": "gas",
+            "actualUsage": {
+              "consumption_volume": 27,
+              "consumption_cost": 126.5,
+              "return_supply_volume": 0,
+              "total_volume": 27,
+              "fixed_cost": 90.42,
+              "variable_cost": 36.08,
+              "total_cost": 126.5
+            },
+            "expectedUsage": {
+              "consumption_volume": 567,
+              "return_supply_volume": 0,
+              "total_volume": 567,
+              "consumption_cost": 955.53,
+              "fixed_cost": 232.58,
+              "variable_cost": 722.95,
+              "total_cost": 955.53
+            },
+            "totalUsage": {
+              "consumption_volume": 594,
+              "consumption_cost": 1082.03,
+              "return_supply_volume": 0,
+              "total_volume": 594,
+              "fixed_cost": 323,
+              "variable_cost": 759.03,
+              "total_cost": 1082.03
+            }
+          }
+        ],
+        "fixed_actual_cost": 208.93,
+        "variable_actual_cost": -60.07,
+        "total_actual_cost": 148.86,
+        "fixed_expected_cost": 548.46,
+        "variable_expected_cost": 558.1,
+        "total_expected_cost": 1106.56,
+        "fixed_total_cost": 757.39,
+        "variable_total_cost": 498.03,
+        "total_cost": 1255.42
+      }
+    ]
+  }
+}
